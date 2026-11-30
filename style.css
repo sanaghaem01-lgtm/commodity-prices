@@ -209,3 +209,13 @@ table.sd td:first-child { white-space: normal; min-width: 5.5rem; }
 table.sd th small { display: block; font-weight: 400; font-size: 0.72rem; color: var(--muted); }
 table.sd td:nth-last-child(2) { font-weight: 700; }
 .partial { display: block; color: var(--muted); font-size: 0.75rem; }
+
+/* صفحه‌ی خلاصه‌ی وضعیت */
+.report h2 { margin-top: 0; }
+.report h3 { font-size: 1rem; margin: 14px 0 0; }
+.report .panel p, .report .panel li { max-width: 72ch; }
+.report ul { margin: 6px 0; padding-inline-start: 20px; display: grid; gap: 6px; }
+.report ul.key { margin: 0; }
+table.rp { min-width: 560px; }
+table.rp th, table.rp td { text-align: right; white-space: normal; vertical-align: top; }
+table.rp td small { display: block; color: var(--muted); font-size: 0.76rem; }
