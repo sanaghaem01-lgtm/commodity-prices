@@ -81,6 +81,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-08-01,Coffee Arabica,7.97,U.S. Dollars per Kilogram,7970.0
 2026-09-01,Coffee Arabica,7.26,U.S. Dollars per Kilogram,7260.0
 2026-10-01,Coffee Arabica,7.4,U.S. Dollars per Kilogram,7400.0
+2026-11-01,Coffee Arabica,7.05,U.S. Dollars per Kilogram,7050.0
 2020-01-01,Coffee Robusta,1.56,U.S. Dollars per Kilogram,1560.0
 2020-02-01,Coffee Robusta,1.5,U.S. Dollars per Kilogram,1500.0
 2020-03-01,Coffee Robusta,1.49,U.S. Dollars per Kilogram,1490.0
@@ -163,6 +164,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-08-01,Coffee Robusta,3.98,U.S. Dollars per Kilogram,3980.0
 2026-09-01,Coffee Robusta,3.69,U.S. Dollars per Kilogram,3690.0
 2026-10-01,Coffee Robusta,3.63,U.S. Dollars per Kilogram,3630.0
+2026-11-01,Coffee Robusta,3.32,U.S. Dollars per Kilogram,3320.0
 2020-01-01,Cocoa,2.6,U.S. Dollars per Kilogram,2600.0
 2020-02-01,Cocoa,2.72,U.S. Dollars per Kilogram,2720.0
 2020-03-01,Cocoa,2.34,U.S. Dollars per Kilogram,2340.0
@@ -245,6 +247,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-08-01,Cocoa,5.95,U.S. Dollars per Kilogram,5950.0
 2026-09-01,Cocoa,5.92,U.S. Dollars per Kilogram,5920.0
 2026-10-01,Cocoa,5.75,U.S. Dollars per Kilogram,5750.0
+2026-11-01,Cocoa,5.34,U.S. Dollars per Kilogram,5340.0
 2020-01-01,Sugar,0.31,U.S. Dollars per Kilogram,310.0
 2020-02-01,Sugar,0.33,U.S. Dollars per Kilogram,330.0
 2020-03-01,Sugar,0.26,U.S. Dollars per Kilogram,260.0
@@ -327,6 +330,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-08-01,Sugar,0.38,U.S. Dollars per Kilogram,380.0
 2026-09-01,Sugar,0.41,U.S. Dollars per Kilogram,410.0
 2026-10-01,Sugar,0.43,U.S. Dollars per Kilogram,430.0
+2026-11-01,Sugar,0.39,U.S. Dollars per Kilogram,390.0
 2020-01-01,Tea,280.542589726087,U.S. Cents per Kilogram,2805.43
 2020-02-01,Tea,267.24550411,U.S. Cents per Kilogram,2672.46
 2020-03-01,Tea,260.1179093454545,U.S. Cents per Kilogram,2601.18
@@ -408,6 +412,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Tea,273.1432294956522,U.S. Cents per Kilogram,2731.43
 2026-08-01,Tea,294.0864149428571,U.S. Cents per Kilogram,2940.86
 2026-09-01,Tea,310.2137725909091,U.S. Cents per Kilogram,3102.14
+2026-10-01,Tea,307.40079265,U.S. Cents per Kilogram,3074.01
 2020-01-01,Wheat,178.2417773015873,U.S. Dollars per Metric Ton,178.24
 2020-02-01,Wheat,172.2311028070175,U.S. Dollars per Metric Ton,172.23
 2020-03-01,Wheat,170.8747516666666,U.S. Dollars per Metric Ton,170.87
@@ -489,6 +494,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Wheat,228.73884495,U.S. Dollars per Metric Ton,228.74
 2026-08-01,Wheat,237.8554019809524,U.S. Dollars per Metric Ton,237.86
 2026-09-01,Wheat,246.85180245,U.S. Dollars per Metric Ton,246.85
+2026-10-01,Wheat,217.4910908317,U.S. Dollars per Metric Ton,217.49
 2020-01-01,Corn,171.8,U.S. Dollars per Metric Ton,171.8
 2020-02-01,Corn,168.7,U.S. Dollars per Metric Ton,168.7
 2020-03-01,Corn,162.4,U.S. Dollars per Metric Ton,162.4
@@ -570,7 +576,8 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Corn,213.4,U.S. Dollars per Metric Ton,213.4
 2026-08-01,Corn,224.0,U.S. Dollars per Metric Ton,224.0
 2026-09-01,Corn,239.6,U.S. Dollars per Metric Ton,239.6
-2026-10-01,Corn,226.5,U.S. Dollars per Metric Ton,226.5
+2026-10-01,Corn,220.3,U.S. Dollars per Metric Ton,220.3
+2026-11-01,Corn,211.8,U.S. Dollars per Metric Ton,211.8
 2020-01-01,Barley,115.0516597904742,U.S. Dollars per Metric Ton,115.05
 2020-02-01,Barley,110.8359566742724,U.S. Dollars per Metric Ton,110.84
 2020-03-01,Barley,101.676812669613,U.S. Dollars per Metric Ton,101.68
@@ -652,6 +659,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Barley,121.9043696921157,U.S. Dollars per Metric Ton,121.9
 2026-08-01,Barley,124.1710257387747,U.S. Dollars per Metric Ton,124.17
 2026-09-01,Barley,125.1051854735405,U.S. Dollars per Metric Ton,125.11
+2026-10-01,Barley,125.7479360139,U.S. Dollars per Metric Ton,125.75
 2020-01-01,Rice,426.0,U.S. Dollars per Metric Ton,426.0
 2020-02-01,Rice,426.5,U.S. Dollars per Metric Ton,426.5
 2020-03-01,Rice,469.6,U.S. Dollars per Metric Ton,469.6
@@ -734,6 +742,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-08-01,Rice,452.8,U.S. Dollars per Metric Ton,452.8
 2026-09-01,Rice,473.2,U.S. Dollars per Metric Ton,473.2
 2026-10-01,Rice,467.4,U.S. Dollars per Metric Ton,467.4
+2026-11-01,Rice,495.1,U.S. Dollars per Metric Ton,495.1
 2020-01-01,Soybeans,337.079705,U.S. Dollars per Metric Ton,337.08
 2020-02-01,Soybeans,325.4283145657895,U.S. Dollars per Metric Ton,325.43
 2020-03-01,Soybeans,319.3361563636364,U.S. Dollars per Metric Ton,319.34
@@ -815,6 +824,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Soybeans,442.4505721529122,U.S. Dollars per Metric Ton,442.45
 2026-08-01,Soybeans,449.043925962608,U.S. Dollars per Metric Ton,449.04
 2026-09-01,Soybeans,481.7223363582059,U.S. Dollars per Metric Ton,481.72
+2026-10-01,Soybeans,458.8316234249,U.S. Dollars per Metric Ton,458.83
 2020-01-01,Soybean Meal,327.9796075368095,U.S. Dollars per Metric Ton,327.98
 2020-02-01,Soybean Meal,320.6449551635789,U.S. Dollars per Metric Ton,320.64
 2020-03-01,Soybean Meal,341.4559597903636,U.S. Dollars per Metric Ton,341.46
@@ -896,6 +906,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Soybean Meal,329.4329095064775,U.S. Dollars per Metric Ton,329.43
 2026-08-01,Soybean Meal,367.665544124595,U.S. Dollars per Metric Ton,367.67
 2026-09-01,Soybean Meal,488.2656993089945,U.S. Dollars per Metric Ton,488.27
+2026-10-01,Soybean Meal,488.2560290976,U.S. Dollars per Metric Ton,488.26
 2020-01-01,Soybean Oil,728.0285131428572,U.S. Dollars per Metric Ton,728.03
 2020-02-01,Soybean Oil,666.8627402105263,U.S. Dollars per Metric Ton,666.86
 2020-03-01,Soybean Oil,592.932549,U.S. Dollars per Metric Ton,592.93
@@ -977,6 +988,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Soybean Oil,1590.383802874623,U.S. Dollars per Metric Ton,1590.38
 2026-08-01,Soybean Oil,1577.085584494794,U.S. Dollars per Metric Ton,1577.09
 2026-09-01,Soybean Oil,1596.491412653566,U.S. Dollars per Metric Ton,1596.49
+2026-10-01,Soybean Oil,1554.493724921,U.S. Dollars per Metric Ton,1554.49
 2020-01-01,Palm Oil,726.5856019038262,U.S. Dollars per Metric Ton,726.59
 2020-02-01,Palm Oil,642.25215585718,U.S. Dollars per Metric Ton,642.25
 2020-03-01,Palm Oil,557.90283704059,U.S. Dollars per Metric Ton,557.9
@@ -1058,6 +1070,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Palm Oil,1106.469929089015,U.S. Dollars per Metric Ton,1106.47
 2026-08-01,Palm Oil,1131.585213143737,U.S. Dollars per Metric Ton,1131.59
 2026-09-01,Palm Oil,1133.128854318491,U.S. Dollars per Metric Ton,1133.13
+2026-10-01,Palm Oil,1087.3633185446,U.S. Dollars per Metric Ton,1087.36
 2020-01-01,Sunflower Oil,1000.215851465217,U.S. Dollars per Metric Ton,1000.22
 2020-02-01,Sunflower Oil,913.6840625,U.S. Dollars per Metric Ton,913.68
 2020-03-01,Sunflower Oil,846.996875,U.S. Dollars per Metric Ton,847.0
@@ -1139,6 +1152,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Sunflower Oil,1786.892210086957,U.S. Dollars per Metric Ton,1786.89
 2026-08-01,Sunflower Oil,1794.674008,U.S. Dollars per Metric Ton,1794.67
 2026-09-01,Sunflower Oil,1676.527083272727,U.S. Dollars per Metric Ton,1676.53
+2026-10-01,Sunflower Oil,1698.9062499545,U.S. Dollars per Metric Ton,1698.91
 2020-01-01,Rapeseed Oil,945.0,U.S. Dollars per Metric Ton,945.0
 2020-02-01,Rapeseed Oil,902.0,U.S. Dollars per Metric Ton,902.0
 2020-03-01,Rapeseed Oil,797.0,U.S. Dollars per Metric Ton,797.0
@@ -1220,7 +1234,8 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Rapeseed Oil,1488.0,U.S. Dollars per Metric Ton,1488.0
 2026-08-01,Rapeseed Oil,1474.0,U.S. Dollars per Metric Ton,1474.0
 2026-09-01,Rapeseed Oil,1442.0,U.S. Dollars per Metric Ton,1442.0
-2026-10-01,Rapeseed Oil,1405.0,U.S. Dollars per Metric Ton,1405.0
+2026-10-01,Rapeseed Oil,1422.0,U.S. Dollars per Metric Ton,1422.0
+2026-11-01,Rapeseed Oil,1433.0,U.S. Dollars per Metric Ton,1433.0
 2020-01-01,Olive Oil,2687.323068217391,U.S. Dollars per Metric Ton,2687.32
 2020-02-01,Olive Oil,2737.9373004,U.S. Dollars per Metric Ton,2737.94
 2020-03-01,Olive Oil,2796.255093772727,U.S. Dollars per Metric Ton,2796.26
@@ -1268,7 +1283,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2023-09-01,Olive Oil,9364.941141309524,U.S. Dollars per Metric Ton,9364.94
 2023-10-01,Olive Oil,9145.115741568183,U.S. Dollars per Metric Ton,9145.12
 2023-11-01,Olive Oil,8891.228564454545,U.S. Dollars per Metric Ton,8891.23
-2023-12-01,Olive Oil,9468.72856007143,U.S. Dollars per Metric Ton,9468.73
+2023-12-01,Olive Oil,9468.7285600714,U.S. Dollars per Metric Ton,9468.73
 2024-01-01,Olive Oil,10281.36925719565,U.S. Dollars per Metric Ton,10281.37
 2024-02-01,Olive Oil,10067.17198240476,U.S. Dollars per Metric Ton,10067.17
 2024-03-01,Olive Oil,9915.865634309524,U.S. Dollars per Metric Ton,9915.87
@@ -1302,6 +1317,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Olive Oil,6185.217099456522,U.S. Dollars per Metric Ton,6185.22
 2026-08-01,Olive Oil,6261.785875714286,U.S. Dollars per Metric Ton,6261.79
 2026-09-01,Olive Oil,6205.01161125,U.S. Dollars per Metric Ton,6205.01
+2026-10-01,Olive Oil,6146.64264,U.S. Dollars per Metric Ton,6146.64
 2020-01-01,Groundnuts,1884.615256826087,U.S. Dollars per Metric Ton,1884.62
 2020-02-01,Groundnuts,1927.676573,U.S. Dollars per Metric Ton,1927.68
 2020-03-01,Groundnuts,1910.10832,U.S. Dollars per Metric Ton,1910.11
@@ -1383,6 +1399,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Groundnuts,2523.67195,U.S. Dollars per Metric Ton,2523.67
 2026-08-01,Groundnuts,2523.67195,U.S. Dollars per Metric Ton,2523.67
 2026-09-01,Groundnuts,2523.67195,U.S. Dollars per Metric Ton,2523.67
+2026-10-01,Groundnuts,2523.67195,U.S. Dollars per Metric Ton,2523.67
 2020-01-01,Beef,5.04,U.S. Dollars per Kilogram,5040.0
 2020-02-01,Beef,4.72,U.S. Dollars per Kilogram,4720.0
 2020-03-01,Beef,4.47,U.S. Dollars per Kilogram,4470.0
@@ -1465,6 +1482,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-08-01,Beef,7.28,U.S. Dollars per Kilogram,7280.0
 2026-09-01,Beef,6.86,U.S. Dollars per Kilogram,6860.0
 2026-10-01,Beef,6.83,U.S. Dollars per Kilogram,6830.0
+2026-11-01,Beef,7.02,U.S. Dollars per Kilogram,7020.0
 2020-01-01,Lamb,135.0480917225713,U.S. Cents per Pound,2977.27
 2020-02-01,Lamb,128.682071685791,U.S. Cents per Pound,2836.92
 2020-03-01,Lamb,117.463062286377,U.S. Cents per Pound,2589.59
@@ -1546,6 +1564,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Lamb,170.2056314219599,U.S. Cents per Pound,3752.35
 2026-08-01,Lamb,168.1244724818638,U.S. Cents per Pound,3706.47
 2026-09-01,Lamb,166.0264192060991,U.S. Cents per Pound,3660.22
+2026-10-01,Lamb,164.543160872,U.S. Cents per Pound,3627.52
 2020-01-01,Poultry,121.7091641633407,U.S. Cents per Pound,2683.2
 2020-02-01,Poultry,108.4255237579346,U.S. Cents per Pound,2390.35
 2020-03-01,Poultry,108.4102443348278,U.S. Cents per Pound,2390.01
@@ -1627,6 +1646,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Poultry,166.2929614523183,U.S. Cents per Pound,3666.09
 2026-08-01,Poultry,164.8704383486793,U.S. Cents per Pound,3634.73
 2026-09-01,Poultry,163.1823029951616,U.S. Cents per Pound,3597.52
+2026-10-01,Poultry,165.7414529974,U.S. Cents per Pound,3653.94
 2020-01-01,Fish (Salmon),8.427607391191566,U.S. Dollars per Kilogram,8427.61
 2020-02-01,Fish (Salmon),7.29450798034668,U.S. Dollars per Kilogram,7294.51
 2020-03-01,Fish (Salmon),6.241109631278298,U.S. Dollars per Kilogram,6241.11
@@ -1708,6 +1728,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Fish (Salmon),7.135598742443582,U.S. Dollars per Kilogram,7135.6
 2026-08-01,Fish (Salmon),7.806495938982282,U.S. Dollars per Kilogram,7806.5
 2026-09-01,Fish (Salmon),7.577719818462025,U.S. Dollars per Kilogram,7577.72
+2026-10-01,Fish (Salmon),7.8417673761,U.S. Dollars per Kilogram,7841.77
 2020-01-01,Shrimp,8.05955,U.S. Dollars per Kilogram,8059.55
 2020-02-01,Shrimp,7.5080425,U.S. Dollars per Kilogram,7508.04
 2020-03-01,Shrimp,7.502631,U.S. Dollars per Kilogram,7502.63
@@ -1789,6 +1810,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Shrimp,6.533314848,U.S. Dollars per Kilogram,6533.31
 2026-08-01,Shrimp,6.710866913,U.S. Dollars per Kilogram,6710.87
 2026-09-01,Shrimp,6.998634183,U.S. Dollars per Kilogram,6998.63
+2026-10-01,Shrimp,7.327040971,U.S. Dollars per Kilogram,7327.04
 2020-01-01,Cotton,1.74,U.S. Dollars per Kilogram,1740.0
 2020-02-01,Cotton,1.69,U.S. Dollars per Kilogram,1690.0
 2020-03-01,Cotton,1.49,U.S. Dollars per Kilogram,1490.0
@@ -1871,6 +1893,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-08-01,Cotton,2.11,U.S. Dollars per Kilogram,2110.0
 2026-09-01,Cotton,2.1,U.S. Dollars per Kilogram,2100.0
 2026-10-01,Cotton,2.0,U.S. Dollars per Kilogram,2000.0
+2026-11-01,Cotton,1.99,U.S. Dollars per Kilogram,1990.0
 2020-01-01,Wool (Coarse),1188.525231223762,U.S. Cents per Kilogram,11885.25
 2020-02-01,Wool (Coarse),1143.091099764525,U.S. Cents per Kilogram,11430.91
 2020-03-01,Wool (Coarse),1008.145571265867,U.S. Cents per Kilogram,10081.46
@@ -1952,6 +1975,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Wool (Coarse),1483.992925,U.S. Cents per Kilogram,14839.93
 2026-08-01,Wool (Coarse),1463.509375,U.S. Cents per Kilogram,14635.09
 2026-09-01,Wool (Coarse),1482.371922222222,U.S. Cents per Kilogram,14823.72
+2026-10-01,Wool (Coarse),1355.4197857143,U.S. Cents per Kilogram,13554.2
 2020-01-01,Wool (Fine),1255.18035,U.S. Cents per Kilogram,12551.8
 2020-02-01,Wool (Fine),1224.221957142857,U.S. Cents per Kilogram,12242.22
 2020-03-01,Wool (Fine),1066.098422222222,U.S. Cents per Kilogram,10660.98
@@ -2033,6 +2057,7 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-07-01,Wool (Fine),1600.7030625,U.S. Cents per Kilogram,16007.03
 2026-08-01,Wool (Fine),1594.6128,U.S. Cents per Kilogram,15946.13
 2026-09-01,Wool (Fine),1630.95442,U.S. Cents per Kilogram,16309.54
+2026-10-01,Wool (Fine),1558.3262,U.S. Cents per Kilogram,15583.26
 2020-01-01,Hides,38.00582653043478,U.S. Cents per Pound,837.88
 2020-02-01,Hides,39.341606414,U.S. Cents per Pound,867.33
 2020-03-01,Hides,40.33202728136364,U.S. Cents per Pound,889.16
@@ -2113,7 +2138,8 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-06-01,Hides,57.14219909,U.S. Cents per Pound,1259.76
 2026-07-01,Hides,56.69320116,U.S. Cents per Pound,1249.86
 2026-08-01,Hides,58.06965266714286,U.S. Cents per Pound,1280.2
-2026-09-01,Hides,57.65533438,U.S. Cents per Pound,1271.07
+2026-09-01,Hides,57.6050973768,U.S. Cents per Pound,1269.96
+2026-10-01,Hides,56.16228144,U.S. Cents per Pound,1238.15
 2020-01-01,Rubber,1.68,U.S. Dollars per Kilogram,1680.0
 2020-02-01,Rubber,1.61,U.S. Dollars per Kilogram,1610.0
 2020-03-01,Rubber,1.5,U.S. Dollars per Kilogram,1500.0
@@ -2196,3 +2222,4 @@ date,commodity,price_original,unit_original,usd_per_ton
 2026-08-01,Rubber,2.73,U.S. Dollars per Kilogram,2730.0
 2026-09-01,Rubber,2.75,U.S. Dollars per Kilogram,2750.0
 2026-10-01,Rubber,2.83,U.S. Dollars per Kilogram,2830.0
+2026-11-01,Rubber,2.68,U.S. Dollars per Kilogram,2680.0

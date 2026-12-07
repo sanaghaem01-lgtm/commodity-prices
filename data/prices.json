@@ -421,6 +421,11 @@
      "date": "2026-10-01",
      "price_original": 7.4,
      "usd_per_ton": 7400.0
+    },
+    {
+     "date": "2026-11-01",
+     "price_original": 7.05,
+     "usd_per_ton": 7050.0
     }
    ]
   },
@@ -843,6 +848,11 @@
      "date": "2026-10-01",
      "price_original": 3.63,
      "usd_per_ton": 3630.0
+    },
+    {
+     "date": "2026-11-01",
+     "price_original": 3.32,
+     "usd_per_ton": 3320.0
     }
    ]
   },
@@ -1265,6 +1275,11 @@
      "date": "2026-10-01",
      "price_original": 5.75,
      "usd_per_ton": 5750.0
+    },
+    {
+     "date": "2026-11-01",
+     "price_original": 5.34,
+     "usd_per_ton": 5340.0
     }
    ]
   },
@@ -1687,6 +1702,11 @@
      "date": "2026-10-01",
      "price_original": 0.43,
      "usd_per_ton": 430.0
+    },
+    {
+     "date": "2026-11-01",
+     "price_original": 0.39,
+     "usd_per_ton": 390.0
     }
    ]
   },
@@ -2104,6 +2124,11 @@
      "date": "2026-09-01",
      "price_original": 310.2137725909091,
      "usd_per_ton": 3102.14
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 307.40079265,
+     "usd_per_ton": 3074.01
     }
    ]
   },
@@ -2521,6 +2546,11 @@
      "date": "2026-09-01",
      "price_original": 246.85180245,
      "usd_per_ton": 246.85
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 217.4910908317,
+     "usd_per_ton": 217.49
     }
    ]
   },
@@ -2941,8 +2971,13 @@
     },
     {
      "date": "2026-10-01",
-     "price_original": 226.5,
-     "usd_per_ton": 226.5
+     "price_original": 220.3,
+     "usd_per_ton": 220.3
+    },
+    {
+     "date": "2026-11-01",
+     "price_original": 211.8,
+     "usd_per_ton": 211.8
     }
    ]
   },
@@ -3360,6 +3395,11 @@
      "date": "2026-09-01",
      "price_original": 125.1051854735405,
      "usd_per_ton": 125.11
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 125.7479360139,
+     "usd_per_ton": 125.75
     }
    ]
   },
@@ -3782,6 +3822,11 @@
      "date": "2026-10-01",
      "price_original": 467.4,
      "usd_per_ton": 467.4
+    },
+    {
+     "date": "2026-11-01",
+     "price_original": 495.1,
+     "usd_per_ton": 495.1
     }
    ]
   },
@@ -4199,6 +4244,11 @@
      "date": "2026-09-01",
      "price_original": 481.7223363582059,
      "usd_per_ton": 481.72
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 458.8316234249,
+     "usd_per_ton": 458.83
     }
    ]
   },
@@ -4616,6 +4666,11 @@
      "date": "2026-09-01",
      "price_original": 488.2656993089945,
      "usd_per_ton": 488.27
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 488.2560290976,
+     "usd_per_ton": 488.26
     }
    ]
   },
@@ -5033,6 +5088,11 @@
      "date": "2026-09-01",
      "price_original": 1596.491412653566,
      "usd_per_ton": 1596.49
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 1554.493724921,
+     "usd_per_ton": 1554.49
     }
    ]
   },
@@ -5450,6 +5510,11 @@
      "date": "2026-09-01",
      "price_original": 1133.128854318491,
      "usd_per_ton": 1133.13
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 1087.3633185446,
+     "usd_per_ton": 1087.36
     }
    ]
   },
@@ -5867,6 +5932,11 @@
      "date": "2026-09-01",
      "price_original": 1676.527083272727,
      "usd_per_ton": 1676.53
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 1698.9062499545,
+     "usd_per_ton": 1698.91
     }
    ]
   },
@@ -6287,8 +6357,13 @@
     },
     {
      "date": "2026-10-01",
-     "price_original": 1405.0,
-     "usd_per_ton": 1405.0
+     "price_original": 1422.0,
+     "usd_per_ton": 1422.0
+    },
+    {
+     "date": "2026-11-01",
+     "price_original": 1433.0,
+     "usd_per_ton": 1433.0
     }
    ]
   },
@@ -6539,7 +6614,7 @@
     },
     {
      "date": "2023-12-01",
-     "price_original": 9468.72856007143,
+     "price_original": 9468.7285600714,
      "usd_per_ton": 9468.73
     },
     {
@@ -6706,6 +6781,11 @@
      "date": "2026-09-01",
      "price_original": 6205.01161125,
      "usd_per_ton": 6205.01
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 6146.64264,
+     "usd_per_ton": 6146.64
     }
    ]
   },
@@ -7121,6 +7201,11 @@
     },
     {
      "date": "2026-09-01",
+     "price_original": 2523.67195,
+     "usd_per_ton": 2523.67
+    },
+    {
+     "date": "2026-10-01",
      "price_original": 2523.67195,
      "usd_per_ton": 2523.67
     }
@@ -7545,6 +7630,11 @@
      "date": "2026-10-01",
      "price_original": 6.83,
      "usd_per_ton": 6830.0
+    },
+    {
+     "date": "2026-11-01",
+     "price_original": 7.02,
+     "usd_per_ton": 7020.0
     }
    ]
   },
@@ -7962,6 +8052,11 @@
      "date": "2026-09-01",
      "price_original": 166.0264192060991,
      "usd_per_ton": 3660.22
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 164.543160872,
+     "usd_per_ton": 3627.52
     }
    ]
   },
@@ -8379,6 +8474,11 @@
      "date": "2026-09-01",
      "price_original": 163.1823029951616,
      "usd_per_ton": 3597.52
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 165.7414529974,
+     "usd_per_ton": 3653.94
     }
    ]
   },
@@ -8796,6 +8896,11 @@
      "date": "2026-09-01",
      "price_original": 7.577719818462025,
      "usd_per_ton": 7577.72
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 7.8417673761,
+     "usd_per_ton": 7841.77
     }
    ]
   },
@@ -9213,6 +9318,11 @@
      "date": "2026-09-01",
      "price_original": 6.998634183,
      "usd_per_ton": 6998.63
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 7.327040971,
+     "usd_per_ton": 7327.04
     }
    ]
   },
@@ -9635,6 +9745,11 @@
      "date": "2026-10-01",
      "price_original": 2.0,
      "usd_per_ton": 2000.0
+    },
+    {
+     "date": "2026-11-01",
+     "price_original": 1.99,
+     "usd_per_ton": 1990.0
     }
    ]
   },
@@ -10052,6 +10167,11 @@
      "date": "2026-09-01",
      "price_original": 1482.371922222222,
      "usd_per_ton": 14823.72
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 1355.4197857143,
+     "usd_per_ton": 13554.2
     }
    ]
   },
@@ -10469,6 +10589,11 @@
      "date": "2026-09-01",
      "price_original": 1630.95442,
      "usd_per_ton": 16309.54
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 1558.3262,
+     "usd_per_ton": 15583.26
     }
    ]
   },
@@ -10884,8 +11009,13 @@
     },
     {
      "date": "2026-09-01",
-     "price_original": 57.65533438,
-     "usd_per_ton": 1271.07
+     "price_original": 57.6050973768,
+     "usd_per_ton": 1269.96
+    },
+    {
+     "date": "2026-10-01",
+     "price_original": 56.16228144,
+     "usd_per_ton": 1238.15
     }
    ]
   },
@@ -11308,9 +11438,14 @@
      "date": "2026-10-01",
      "price_original": 2.83,
      "usd_per_ton": 2830.0
+    },
+    {
+     "date": "2026-11-01",
+     "price_original": 2.68,
+     "usd_per_ton": 2680.0
     }
    ]
   }
  ],
- "last_updated": "2026-11-09T15:00:34Z"
+ "last_updated": "2026-12-07T09:38:50Z"
 }
