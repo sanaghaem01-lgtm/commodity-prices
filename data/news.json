@@ -3,10 +3,28 @@
  "categories": {
   "قهوه، کاکائو، شکر و چای": [
    {
-    "title": "Tea farmers in Kenya demand full implementation of tea act to protect industry gains",
-    "url": "https://www.foodbusinessmea.com/tea-farmers-in-kenya-demand-full-implementation-of-tea-act-to-protect-industry-gains/",
+    "title": "Study: Climate Change May Erode Coffee Quality and Price Premiums",
+    "url": "https://dailycoffeenews.com/2026/12/14/study-climate-change-may-erode-coffee-quality-and-price-premiums/",
+    "source": "Daily Coffee News",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Zambia sugar targets 500,000 tonnes of annual production capacity, seeks 5,000 hectares",
+    "url": "https://www.foodbusinessmea.com/zambia-sugar-targets-500000-tonnes-of-annual-production-capacity-seeks-5000-hectares/",
     "source": "Food Business MEA",
-    "date": "2026-12-10"
+    "date": "2026-12-14"
+   },
+   {
+    "title": "India extends duty-free raw sugar imports until July 2027",
+    "url": "https://www.foodbusinessmea.com/india-extends-duty-free-raw-sugar-imports-until-july-2027/",
+    "source": "Food Business MEA",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Lower sugar imports more than offset higher output for 2026-27",
+    "url": "https://www.bakingbusiness.com/articles/67381-lower-sugar-imports-more-than-offset-higher-output-for-2026-27",
+    "source": "Baking Business",
+    "date": "2026-12-14"
    },
    {
     "title": "Barry Callebaut appoints industry heavyweight as cocoa pressures mount",
@@ -15,86 +33,68 @@
     "date": "2026-12-08"
    },
    {
-    "title": "Fair Mountain Coffee Roasters Climbs to Three New Jersey Cafes",
-    "url": "https://dailycoffeenews.com/2026/12/10/fair-mountain-coffee-roasters-climbs-to-three-new-jersey-cafes/",
+    "title": "Lady Falcon Coffee Club Swoops Into New San Francisco Roastery",
+    "url": "https://dailycoffeenews.com/2026/12/14/lady-falcon-coffee-club-swoops-into-new-san-francisco-roastery/",
     "source": "Daily Coffee News",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "ofi assesses 745,000 hectares of cocoa farmland under regenerative agriculture",
-    "url": "https://www.foodbusinessmea.com/ofi-assesses-745000-hectares-of-cocoa-farmland-under-regenerative-agriculture/",
-    "source": "Food Business MEA",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "1–2 Cups of Coffee Linked to Lower Blood Clot Recurrence",
-    "url": "https://dailycoffeenews.com/2026/12/09/1-2-cups-of-coffee-linked-to-lower-blood-clot-recurrence/",
-    "source": "Daily Coffee News",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "‘Sugar baby’: Caterpillar’s DW6 tractor hides tough hauling history",
-    "url": "https://www.farmprogress.com/farming-equipment/-sugar-baby-caterpillar-s-dw6-tractor-hides-tough-hauling-history",
-    "source": "Farm Progress",
-    "date": "2026-12-08"
+    "date": "2026-12-14"
    }
   ],
   "غلات": [
    {
-    "title": "Corn sinks near 6-month low after USDA slashes exports",
-    "url": "https://www.farmprogress.com/crops/corn-sinks-to-2-week-low-after-usda-slashes-exports",
+    "title": "Corn and soybean prices have room to rally",
+    "url": "https://www.farmprogress.com/marketing/corn-and-soybean-prices-have-room-to-rally",
     "source": "Farm Progress",
-    "date": "2026-12-10"
+    "date": "2026-12-14"
    },
    {
-    "title": "USDA Exports: China buys soybeans, unknown buys corn",
-    "url": "https://www.farmprogress.com/marketing/flash-sales",
+    "title": "CoBank: Biofuel expansion to drive 2027 US corn, oilseed markets",
+    "url": "https://www.world-grain.com/articles/23556-cobank-biofuel-expansion-to-drive-2027-us-corn-oilseed-markets",
+    "source": "World-Grain",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Rebranded wheat organization to stoke US domestic demand",
+    "url": "https://www.world-grain.com/articles/23555-rebranded-wheat-organization-to-stoke-us-domestic-demand",
+    "source": "World-Grain",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Can rice futures push north of $20?",
+    "url": "https://www.farmprogress.com/rice/can-rice-futures-push-north-of-20-",
     "source": "Farm Progress",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
-    "title": "India posts 10th straight record grain harvest",
-    "url": "https://www.world-grain.com/articles/23542-india-posts-10th-straight-record-grain-harvest",
-    "source": "World-Grain",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "Weather woes lower 2026-27 EU grain production",
-    "url": "https://www.world-grain.com/articles/23539-weather-woes-lower-2026-27-eu-grain-production",
-    "source": "World-Grain",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Opinion: Biofuel rule leaves wheat behind",
-    "url": "https://www.bakingbusiness.com/articles/67358-opinion-biofuel-rule-leaves-wheat-behind",
-    "source": "Baking Business",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "AGID launches as intelligence partner for grain value chain",
-    "url": "https://www.feedstuffs.com/agribusiness-news/agid-launches-as-intelligence-partner-for-grain-value-chain",
+    "title": "How WASDE influences grain elevator decisions",
+    "url": "https://www.feedstuffs.com/grain-market-news/how-wasde-influences-grain-elevator-decisions",
     "source": "Feedstuffs",
-    "date": "2026-12-08"
+    "date": "2026-12-11"
+   },
+   {
+    "title": "National Wheat Promotion Board makes debut",
+    "url": "https://www.bakingbusiness.com/articles/67375-national-wheat-promotion-board-makes-debut",
+    "source": "Baking Business",
+    "date": "2026-12-11"
    }
   ],
   "دانه‌های روغنی و روغن": [
    {
-    "title": "Soybean bulls run on firm demand",
-    "url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
+    "title": "Corn and soybean prices have room to rally",
+    "url": "https://www.farmprogress.com/marketing/corn-and-soybean-prices-have-room-to-rally",
     "source": "Farm Progress",
-    "date": "2026-12-10"
+    "date": "2026-12-14"
    },
    {
-    "title": "USDA Exports: China buys soybeans, unknown buys corn",
+    "title": "USDA Exports: China buys soybeans, sorghum",
     "url": "https://www.farmprogress.com/marketing/flash-sales",
     "source": "Farm Progress",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
-    "title": "Canadian wheat, canola crops decline",
-    "url": "https://www.world-grain.com/articles/23532-canadian-wheat-canola-crops-decline",
+    "title": "CoBank: Biofuel expansion to drive 2027 US corn, oilseed markets",
+    "url": "https://www.world-grain.com/articles/23556-cobank-biofuel-expansion-to-drive-2027-us-corn-oilseed-markets",
     "source": "World-Grain",
-    "date": "2026-12-07"
+    "date": "2026-12-11"
    },
    {
     "title": "United Soybean Board elects chairman",
@@ -105,16 +105,16 @@
   ],
   "گوشت و آبزیان": [
    {
-    "title": "US wholesale: Canada’s winter fishery opening pushes down larger live lobster prices; steady meat values hide weak market",
-    "url": "https://www.undercurrentnews.com/2026/12/10/us-wholesale-canadas-winter-fishery-opening-pushes-down-larger-live-lobster-prices-steady-meat-values-hide-weak-market/",
+    "title": "China clears first Norwegian seafood shipment using electronic health certificate checks",
+    "url": "https://www.undercurrentnews.com/2026/12/14/china-clears-first-norwegian-seafood-shipment-using-electronic-health-certificate-checks/",
     "source": "Undercurrent News",
-    "date": "2026-12-10"
+    "date": "2026-12-14"
    },
    {
-    "title": "EU proposes ban on cages for poultry",
-    "url": "https://www.foodnavigator.com/Article/2026/12/10/eu-proposes-poultry-cage-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "source": "FoodNavigator",
-    "date": "2026-12-10"
+    "title": "Canadian province contemplates ban on cash sales of lobster, other seafood",
+    "url": "https://www.undercurrentnews.com/2026/12/14/canadian-province-contemplates-ban-on-cash-sales-of-lobster-other-seafood/",
+    "source": "Undercurrent News",
+    "date": "2026-12-14"
    },
    {
     "title": "US beef, pork exports begin to rebound in October",
@@ -129,16 +129,16 @@
     "date": "2026-12-09"
    },
    {
-    "title": "Why cattle market may have more room to run",
-    "url": "https://www.farmprogress.com/livestock/why-cattle-market-may-have-more-room-to-run",
-    "source": "Farm Progress",
-    "date": "2026-12-07"
+    "title": "USDA to review cultivated-meat oversight as Rollins urges state sales bans",
+    "url": "https://www.just-food.com/news/usda-to-review-cultivated-meat-oversight-as-rollins-urges-state-sales-bans/",
+    "source": "Just Food",
+    "date": "2026-12-14"
    },
    {
-    "title": "New aquaculture project aims to add 25,000 tonnes of tilapia to Philippine market",
-    "url": "https://www.agnavigator.com/Article/2026/12/07/new-aquaculture-project-aims-to-add-25000-tonnes-of-tilapia-to-philippine-market/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "source": "FeedNavigator",
-    "date": "2026-12-07"
+    "title": "Conveyor systems advance automation in meat and poultry plants",
+    "url": "https://www.meatpoultry.com/articles/34444-conveyor-systems-advance-automation-in-meat-and-poultry-plants",
+    "source": "Meat+Poultry",
+    "date": "2026-12-11"
    }
   ],
   "مواد اولیه‌ی کشاورزی": [
@@ -149,28 +149,10 @@
     "date": "2026-12-08"
    },
    {
-    "title": "Robinson: Summarizing the early December Cotton Market",
-    "url": "https://www.cottongrower.com/market-analysis/robinson-summarizing-the-early-december-cotton-market/",
+    "title": "U.S. Cotton Trust Protocol Annual Report Shows the Program Hitting All Goals",
+    "url": "https://www.cottongrower.com/cotton-production/sustainability/u-s-cotton-trust-protocol-annual-report-shows-the-program-hitting-all-goals/",
     "source": "Cotton Grower",
-    "date": "2026-12-04"
-   },
-   {
-    "title": "Up in flames: Why risk management is so important for harvested cotton",
-    "url": "https://www.farmprogress.com/cotton/up-in-flames-why-risk-management-is-so-important-for-harvested-cotton",
-    "source": "Farm Progress",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "‘Sugar baby’: Caterpillar’s DW6 tractor hides tough hauling history",
-    "url": "https://www.farmprogress.com/farming-equipment/-sugar-baby-caterpillar-s-dw6-tractor-hides-tough-hauling-history",
-    "source": "Farm Progress",
     "date": "2026-12-08"
-   },
-   {
-    "title": "Supima Reaches 1,000+ Licensed Partners, Setting The Benchmark For Verified Cotton Credibility",
-    "url": "https://www.textileworld.com/textile-world/fiber-world/2026/12/supima-reaches-1000-licensed-partners-setting-the-benchmark-for-verified-cotton-credibility/",
-    "source": "Textile World",
-    "date": "2026-12-07"
    }
   ]
  },
@@ -224,5 +206,5 @@
    }
   ]
  },
- "last_updated": "2026-12-10T23:15:03Z"
+ "last_updated": "2026-12-15T02:21:13Z"
 }
